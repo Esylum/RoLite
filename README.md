@@ -20,6 +20,27 @@ Grab the latest ready-to-run package from [**GitHub Releases**](https://github.c
 
 ---
 
+## Interface Preview
+
+*(Preview screenshots use synthetic demo accounts — no real user data.)*
+
+### Monitor — Live Telemetry, RAM Caps & Grid Tiler
+![RoLite Monitor](docs/screenshots/01-monitor.png)
+
+### Launch — App Mode (No Link) & Batch Queue
+![RoLite Launch](docs/screenshots/02-launch.png)
+
+### Accounts — Encrypted DPAPI Vault & Web Profiles
+![RoLite Accounts](docs/screenshots/03-accounts.png)
+
+### Performance — Presets & Hard RAM Press Cap
+![RoLite Performance](docs/screenshots/04-performance.png)
+
+### Settings — Sleep-to-Tray, Portable Storage & Shortcuts
+![RoLite Settings](docs/screenshots/05-settings.png)
+
+---
+
 ## Portability (Other Devices)
 
 Yes — **RoLite works on other Windows 10/11 64-bit PCs.**
