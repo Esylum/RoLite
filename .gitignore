@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+
+# Portable runtime data (vault DB, logs, avatar cache)
+data/
+
+# Pre-built standalone binaries & release archives (distributed via GitHub Releases)
+/*.exe
+/*.zip
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
